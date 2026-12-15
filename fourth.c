@@ -8,7 +8,7 @@ int main() {
 
     while (attempts > 0) {
         printf("Enter password: ");
-        scanf("%49s", enteredPassword);
+        scanf("%s", enteredPassword);
 
         if (strcmp(enteredPassword, correctPassword) == 0) {
             printf("Login successful! Welcome.\n");
